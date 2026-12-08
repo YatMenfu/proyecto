@@ -8,9 +8,8 @@
 
 ## ¿Cuál es el efecto de residir en una zona rural sobre la probabilidad de cursar estudios de nivel superior en jóvenes de entre 18 y 24 años?
 
-> [Una pregunta, no un tema. Debe poder contestarse con los datos que se listan
-> abajo. Ejemplo: «¿Reduce la asistencia a preescolar la probabilidad de repetir
-> primer año de primaria?», no «educación temprana en México».]
+ Mi resultado vale si este supuesto se cumple; esta es la
+razón para creerlo y esta es la razón por la que podría fallar. 
 
 ## Datos
 
@@ -24,7 +23,13 @@
 
 | Variable | Significado | Unidades |
 |---|---|---|
-| | | |
+| Variable dependiente (Y) | 1 si el joven cursa estudios de educación superior y 0 en caso contrario. | Binaria |
+| Variable de interés (X) | 1 si reside en una localidad rural y 0 si reside en una localidad urbana. | Binaria |
+| Edad | Edad del individuo. | Años (Conteo) |
+| Sexo | Sexo del individuo. | Categoría sin orden |
+| Escolaridad padres | Nivel educativo de los padres. | Categoría con orden |
+| Estado socioeconómico | Condición socioeconómica del hogar. | Categoría con orden |
+| Entidad | Región en la que reside el individuo. | Categoría sin orden |
 
 Si los datos no se pueden versionar por tamaño o licencia, `codigo/descargar_datos.py`
 debe obtenerlos y el README debe decir cómo.
