@@ -15,7 +15,7 @@ razón para creerlo y esta es la razón por la que podría fallar.
 
 | | |
 |---|---|
-| Fuente | [encuesta, institución, artículo; con liga] |
+| Fuente | [Encuesta Nacional de Ingresos y Gastos de los Hogares, ENIGH 2024, https://www.inegi.org.mx/programas/enigh/nc/2024/?utm_source=chatgpt.com#Microdatos] |
 | Archivo | `datos/[archivo]` |
 | Unidad de observación | [individuo / empresa / municipio-año] |
 | N | [número] |
