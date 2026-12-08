@@ -6,7 +6,7 @@
 
 ---
 
-## ¿Cuál es el efecto de residir en una zona rural sobre la probabilidad de cursar estudios de educación superior?
+## ¿Cuál es el efecto de residir en una zona rural sobre la probabilidad de cursar estudios de nivel superior?
 
 > [Una pregunta, no un tema. Debe poder contestarse con los datos que se listan
 > abajo. Ejemplo: «¿Reduce la asistencia a preescolar la probabilidad de repetir
