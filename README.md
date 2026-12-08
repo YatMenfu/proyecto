@@ -1,4 +1,4 @@
-# Educación rural
+# Educación en zonas rurales
 
 **Econometría I — Facultad de Ciencias, UNAM · Semestre 2027-I**
 
