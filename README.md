@@ -17,9 +17,9 @@ razón para creerlo y esta es la razón por la que podría fallar.
 |---|---|
 | Fuente | [Encuesta Nacional de Ingresos y Gastos de los Hogares, ENIGH 2024, https://www.inegi.org.mx/programas/enigh/nc/2024/?utm_source=chatgpt.com#Microdatos] |
 | Archivo | `datos/[archivo]` |
-| Unidad de observación | [individuo / empresa / municipio-año] |
+| Unidad de observación | [Individuos de entre 18 y 24 años residentes en México] |
 | N | [número] |
-| Periodo | [años] |
+| Periodo | [21 de agosto al 28 de noviembre de 2024] |
 
 | Variable | Significado | Unidades |
 |---|---|---|
