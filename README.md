@@ -6,7 +6,7 @@
 
 ---
 
-## ¿Cuál es el efecto de residir en una zona rural sobre la probabilidad de cursar estudios de nivel superior en jóvenes de entre 18 y 24 años?
+## ¿Cuál es el efecto de residir en una zona rural sobre la probabilidad de cursar estudios de nivel superior en jóvenes de entre 18 y 24 años, considerando sus características socioeconómicas y demográficas?
 
  Mi resultado vale si este supuesto se cumple; esta es la
 razón para creerlo y esta es la razón por la que podría fallar. 
