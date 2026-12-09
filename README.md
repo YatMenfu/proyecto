@@ -8,8 +8,7 @@
 
 ## ¿Cuál es el efecto de residir en una zona rural sobre la probabilidad de cursar estudios de nivel superior en jóvenes de entre 18 y 24 años, considerando sus características socioeconómicas y demográficas?
 
- Mi resultado vale si este supuesto se cumple; esta es la
-razón para creerlo y esta es la razón por la que podría fallar. 
+El residir en una localidad rural disminuye la probabilidad de cursar estudios de educación superior en jóvenes de 18 a 24 años en México, será válido como efecto causal si, al controlar por edad, sexo, escolaridad de los padres, condición socioeconómica y región geográfica, no existen otros factores que influyan simultáneamente en el lugar de residencia y en la decisión de cursar la universidad. La razón para creer que este supuesto podría cumplirse es que estas variables permiten comparar a jóvenes rurales y urbanos con características similares. Sin embargo, podría fallar si existen factores no observados, como las aspiraciones académicas o el apoyo familiar, o si los jóvenes se convierten en foráneos para continuar sus estudios universitarios.
 
 ## Datos
 
