@@ -38,7 +38,6 @@ debe obtenerlos y el README debe decir cómo.
 
 ## Modelo y estimador
 
-Probabilidad de asistir = función de zona rural y controles del hogar
 > [La ecuación. Qué estimador y por qué. A qué nivel se agrupan los errores estándar
 > y por qué a ése. Si el modelo es no lineal, qué efecto marginal se reporta —AME o
 > MEM— y por qué.]
