@@ -35,7 +35,14 @@ debe obtenerlos y el README debe decir cómo.
 
 ## Modelo y estimador
 
-Primero definamos $Z_i={}&\beta_0+\beta_1 Rural_i+\beta_2 Edad_i\\&+\beta_3Mujer_i+\boldsymbol{\beta}_4'EscMadre_i\\&+\boldsymbol{\beta}_5'EscPadre_i+\boldsymbol{\beta}_6'Estrato_i\\&+\beta_7 Ingreso_i+\delta_{e(i)}$
+Primero definamos $$
+\begin{aligned}
+Z_i ={}& \beta_0 + \beta_1 Rural_i + \beta_2 Edad_i\\
+&+ \beta_3 Mujer_i + \boldsymbol{\beta}_4' EscMadre_i\\
+&+ \boldsymbol{\beta}_5' EscPadre_i + \boldsymbol{\beta}_6' Estrato_i\\
+&+ \beta_7 Ingreso_i + \delta_{e(i)}
+\end{aligned}
+$$
 
 > [La ecuación. Qué estimador y por qué. A qué nivel se agrupan los errores estándar
 > y por qué a ése. Si el modelo es no lineal, qué efecto marginal se reporta —AME o
