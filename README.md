@@ -22,7 +22,7 @@
 |---|---|---|
 | educacion_superior (Y) | Cursa educación superior | 1=si y 0=no(Binaria) |
 | rural (X) | Lugar donde reside es rural | 1=si y 0=no (Binaria) |
-| Edad | Edad del individuo | Años (Conteo) |
+| edad | Edad del individuo | Años (Conteo) |
 | mujer | Es mujer | 1=si y 0=no (Binaria) |
 | escolaridad_madre | Nivel educativo de la madre | 	Nivel educativo(Categoría con orden) |
 | escolaridad_padre | Nivel educativo del padre | 	Nivel educativo(Categoría con orden) |
@@ -39,10 +39,10 @@ Primero definamos:
 
 $$
 \begin{aligned}
-Z_i ={}& \beta_0 + \beta_1 Rural_i + \beta_2 Edad_i \\
-&+ \beta_3 Mujer_i + \boldsymbol{\beta}_4' EscMadre_i \\
-&+ \boldsymbol{\beta}_5' EscPadre_i + \boldsymbol{\beta}_6' Estrato_i \\
-&+ \beta_7 Ingreso_i + \delta_{e(i)}
+Z_i ={}& \beta_0 + \beta_1 rural_i + \beta_2 edad_i \\
+&+ \beta_3 mujer_i + \boldsymbol{\beta}_4' escolaridad_madre_i \\
+&+ \boldsymbol{\beta}_5' escolaridad_padre_i + \boldsymbol{\beta}_6' est_socio_i \\
+&+ \beta_7 ing_cor_i + \delta_{e(i)}
 \end{aligned}
 $$
 
