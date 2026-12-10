@@ -41,13 +41,7 @@ debe obtenerlos y el README debe decir cómo.
 
 Para que la relación estimada entre residir en una localidad rural y la probabilidad de cursar estudios de educación superior pueda interpretarse como un efecto causal en jóvenes de 18 a 24 años en México, necesitamos que se cumpla que al controlar las variables por edad, sexo, escolaridad de los padres, condición socioeconómica y región geográfica, no existen otros factores que influyan simultáneamente en el lugar de residencia y en la decisión de cursar la universidad. 
 La razón para creer que este supuesto podría cumplirse es que las variables de control permiten reducir las diferencias observables entre los jóvenes de localidades rurales y urbanas. Sin embargo, podría incumplirse debido a factores no observados, como las aspiraciones académicas, el apoyo familiar o la migración de jóvenes para continuar sus estudios. Esto es muy importante porque la encuesta de ENIGH 2024 registra el lugar de residencia actual y no el lugar donde vivían los jóvenes antes de ingresar a la universidad.
-Se espera encontrar una relación negativa entre vivir en una zona rural y la probabilidad de cursar estudios de nivel superior.
-> [El supuesto que hace creíble la interpretación causal, enunciado de manera que se
-> pueda discutir. Qué lo pondría en duda. Qué evidencia se ofrece a su favor.
->
-> Si el trabajo es descriptivo, decirlo aquí explícitamente y evitar lenguaje causal
-> en el resto del documento. Un trabajo descriptivo honesto vale más que uno causal
-> sin identificación.]
+Se espera encontrar una relación negativa entre vivir en una zona rural y la probabilidad de cursar estudios de nivel superior debido a que en las zonas rurales hay mayor número de carencias económicas, tecnológicas y baja oferta educativa local.
 
 ## Resultados principales
 
