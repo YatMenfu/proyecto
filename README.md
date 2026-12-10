@@ -20,13 +20,15 @@
 
 | Variable | Significado | Unidades |
 |---|---|---|
-| Variable dependiente (Y) | 1 si el joven cursa estudios de educación superior y 0 en caso contrario. | Binaria |
-| Variable de interés (X) | 1 si reside en una localidad rural y 0 si reside en una localidad urbana. | Binaria |
+| educacion_superior (Y) | Cursa educación superior | 1=si y 0=no(Binaria) |
+| rural (X) | Lugar donde reside es rural | 1=si y 0=no (Binaria) |
 | Edad | Edad del individuo. | Años (Conteo) |
-| Sexo | Sexo del individuo. | Categoría sin orden |
-| Escolaridad padres | Nivel educativo de los padres. | Categoría con orden |
-| Estado socioeconómico | Condición socioeconómica del hogar. | Categoría con orden |
-| Entidad | Región en la que reside el individuo. | Categoría sin orden |
+| mujer | Es mujer | 1=si y 0=no (Binaria) |
+| escolaridad_madre | Nivel educativo de la madre. | 	Nivel educativo(Categoría con orden) |
+| escolaridad_padre | Nivel educativo del padre. | 	Nivel educativo(Categoría con orden) |
+| est_socio | Nivel socioeconómica del hogar. | Bajo, medio bajo, medio alto y alto(Categoría con orden) |
+| ing_cor |	Ingreso corriente trimestral del hogar | Pesos mexicanos(Continua) | 
+| entidad | Entidad federativa en la que reside el individuo. | Códigos del 1 al 32(Categoría sin orden) |
 
 Si los datos no se pueden versionar por tamaño o licencia, `codigo/descargar_datos.py`
 debe obtenerlos y el README debe decir cómo.
