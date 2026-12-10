@@ -22,13 +22,13 @@
 |---|---|---|
 | educacion_superior (Y) | Cursa educación superior | 1=si y 0=no(Binaria) |
 | rural (X) | Lugar donde reside es rural | 1=si y 0=no (Binaria) |
-| Edad | Edad del individuo. | Años (Conteo) |
+| Edad | Edad del individuo | Años (Conteo) |
 | mujer | Es mujer | 1=si y 0=no (Binaria) |
-| escolaridad_madre | Nivel educativo de la madre. | 	Nivel educativo(Categoría con orden) |
-| escolaridad_padre | Nivel educativo del padre. | 	Nivel educativo(Categoría con orden) |
-| est_socio | Nivel socioeconómica del hogar. | Bajo, medio bajo, medio alto y alto(Categoría con orden) |
+| escolaridad_madre | Nivel educativo de la madre | 	Nivel educativo(Categoría con orden) |
+| escolaridad_padre | Nivel educativo del padre | 	Nivel educativo(Categoría con orden) |
+| est_socio | Nivel socioeconómica del hogar | Bajo, medio bajo, medio alto y alto(Categoría con orden) |
 | ing_cor |	Ingreso corriente trimestral del hogar | Pesos mexicanos(Continua) | 
-| entidad | Entidad federativa en la que reside el individuo. | Códigos del 1 al 32(Categoría sin orden) |
+| entidad | Entidad federativa en la que reside el individuo | Códigos del 1 al 32(Categoría sin orden) |
 
 Si los datos no se pueden versionar por tamaño o licencia, `codigo/descargar_datos.py`
 debe obtenerlos y el README debe decir cómo.
