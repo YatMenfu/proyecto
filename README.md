@@ -6,7 +6,7 @@
 
 ---
 
-## ¿En qué medida vivir en una localidad rural se asocia con la probabilidad de cursar estudios de educación superior en jóvenes de entre 18 y 24 años en México durante 2024, controlando por sus características socioeconómicas y demográficas, en comparación con una localidad urbana?
+## ¿En qué medida vivir en una localidad rural se asocia con la probabilidad de cursar estudios de educación superior en jóvenes de entre 18 y 24 años en México, controlando por sus características socioeconómicas y demográficas, en comparación con una localidad urbana?
 
 El residir en una localidad rural disminuye la probabilidad de cursar estudios de educación superior en jóvenes de 18 a 24 años en México, será válido como efecto causal si, al controlar por edad, sexo, escolaridad de los padres, condición socioeconómica y región geográfica, no existen otros factores que influyan simultáneamente en el lugar de residencia y en la decisión de cursar la universidad. La razón para creer que este supuesto podría cumplirse es que estas variables permiten comparar a jóvenes rurales y urbanos con características similares. Sin embargo, podría fallar si existen factores no observados, como las aspiraciones académicas o el apoyo familiar, o si los jóvenes se convierten en foráneos para continuar sus estudios universitarios.
 
