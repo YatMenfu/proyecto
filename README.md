@@ -35,7 +35,8 @@ debe obtenerlos y el README debe decir cómo.
 
 ## Modelo y estimador
 
-Primero definamos $$
+Primero definamos
+
 \begin{aligned}
 Z_i ={}& \beta_0 + \beta_1 Rural_i + \beta_2 Edad_i\\
 &+ \beta_3 Mujer_i + \boldsymbol{\beta}_4' EscMadre_i\\
