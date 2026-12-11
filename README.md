@@ -15,7 +15,7 @@
 | Fuente | Encuesta Nacional de Ingresos y Gastos de los Hogares, ENIGH 2024, https://www.inegi.org.mx/programas/enigh/nc/2024/?utm_source=chatgpt.com#Microdatos |
 | Archivo | `datos/ENIGH_2024.csv` |
 | Unidad de observación | Jóvenes de entre 18 y 24 años residentes en México |
-| N | 34318 |
+| N | 16130 |
 | Periodo | 21 de agosto al 28 de noviembre de 2024 |
 
 | Variable | Significado | Unidades |
