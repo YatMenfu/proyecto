@@ -48,7 +48,9 @@ $$
 
 Se utiliza un modelo Probit estimado mediante máxima verosimilitud debido a que la variable dependiente es binaria: toma el valor de uno si el joven cursa estudios de educación superior y cero en caso contrario.
 
-Se selecciona Probit frente al Modelo de Probabilidad Lineal estimado por Mínimos Cuadrados Ordinarios, debido a que permite obtener probabilidades dentro del intervalo de cero a uno y efectos marginales que varían según las características de cada individuo.
+Se selecciona Probit frente al Modelo de Probabilidad Lineal estimado por Mínimos Cuadrados Ordinarios, debido a que permite obtener probabilidades dentro del intervalo de cero a uno y efectos marginales que varían según las características de cada individuo.La interpretación causal del resultado requiere que, una vez consideradas la edad, el sexo, la escolaridad de ambos padres y las características socioeconómicas y geográficas previas, no existan factores no observados que influyan simultáneamente en la residencia rural y en la probabilidad de cursar educación superior.
+
+Este supuesto podría incumplirse por la migración educativa, las aspiraciones académicas o el apoyo familiar no observado. Debido a que la ENIGH 2024 contiene datos de corte transversal y no se dispone de una variable instrumental válida, los resultados se interpretan como asociaciones estadísticas ajustadas y no como efectos causales.
 
 Los errores estándar se agrupan a nivel de Unidad Primaria de Muestreo (UPM), debido a que la residencia rural es constante dentro de cada conglomerado y los individuos pertenecientes a una misma UPM pueden compartir características económicas, sociales y educativas que generan correlación entre sus términos de error.
 
