@@ -75,9 +75,6 @@ Se espera encontrar una relación negativa entre vivir en una zona rural y la pr
 
 
 
-> [Dos o tres afirmaciones empíricas, cada una con su magnitud, sus unidades y su
-> margen de error. No una tabla de regresión sin traducir.]
-
 ## Verificación
 
 > [Cuál de las tres se hizo, y su resultado:
