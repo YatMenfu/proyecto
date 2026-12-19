@@ -71,7 +71,7 @@ Se espera encontrar una relación negativa entre vivir en una zona rural y la pr
 
 1. Los jóvenes que viven en localidades rurales tienen una probabilidad 5.15 puntos porcentuales menor de cursar educación de nivel superior respecto a quienes viven en zonas urbanas.
 
-2. Las mujeres presentan una probabilidad 7.74 puntos porcentuales mayor de cursar educación superior en comparación con los hombres.
+2. Las mujeres presentan una probabilidad 7.73 puntos porcentuales mayor de cursar educación superior en comparación con los hombres.
 
 3. Por cada año más de edad, la probabilidad de cursar educación superior disminuye aproximadamente 3.42 puntos porcentuales.
 
