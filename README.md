@@ -73,7 +73,6 @@ Se espera encontrar una relación negativa entre vivir en una zona rural y la pr
 
 2. Las mujeres presentan una probabilidad 7.73 puntos porcentuales mayor de cursar educación superior en comparación con los hombres.
 
-3. Por cada año más de edad, la probabilidad de cursar educación superior disminuye aproximadamente 3.42 puntos porcentuales.
 
 
 > [Dos o tres afirmaciones empíricas, cada una con su magnitud, sus unidades y su
