@@ -47,8 +47,8 @@ Z_i ={}& \beta_0 + \beta_1 Rural_i + \beta_2 Edad_i \\
 $$
 
 Se utiliza un modelo Probit estimado mediante máxima verosimilitud debido a que la variable dependiente es binaria: toma el valor de uno si el joven cursa estudios de educación superior y cero en caso contrario.
-
 Se selecciona Probit frente al Modelo de Probabilidad Lineal estimado por Mínimos Cuadrados Ordinarios, debido a que permite obtener probabilidades dentro del intervalo de cero a uno y efectos marginales que varían según las características de cada individuo. Asimismo, se estima un modelo Logit como análisis de robustez.
+Los errores estándar se agrupan a nivel de Unidad Primaria de Muestreo (UPM), debido a que la residencia rural es constante dentro de cada conglomerado y los individuos pertenecientes a una misma UPM pueden compartir características económicas, sociales y educativas que generan correlación entre sus términos de error.
 
 > [La ecuación. Qué estimador y por qué. A qué nivel se agrupan los errores estándar
 > y por qué a ése. Si el modelo es no lineal, qué efecto marginal se reporta —AME o
