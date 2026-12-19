@@ -53,6 +53,7 @@ Se selecciona Probit frente al Modelo de Probabilidad Lineal estimado por Mínim
 Este supuesto podría incumplirse por la migración educativa, las aspiraciones académicas o el apoyo familiar no observado. Debido a que la ENIGH 2024 contiene datos de corte transversal y no se dispone de una variable instrumental válida, los resultados se interpretan como asociaciones estadísticas ajustadas y no como efectos causales.
 
 Los errores estándar se agrupan a nivel de Unidad Primaria de Muestreo (UPM), debido a que la residencia rural es constante dentro de cada conglomerado y los individuos pertenecientes a una misma UPM pueden compartir características económicas, sociales y educativas que generan correlación entre sus términos de error.
+Se utilizan errores estándar robustos agrupados a nivel de Unidad Primaria de Muestreo (UPM), debido a que la residencia rural es constante dentro de cada conglomerado y los individuos que pertenecen a una misma UPM pueden compartir condiciones económicas, sociales y educativas. La agrupación permite considerar la posible correlación entre sus términos de error y realizar una inferencia estadística más adecuada que la obtenida mediante errores estándar clásicos.
 
 > [La ecuación. Qué estimador y por qué. A qué nivel se agrupan los errores estándar
 > y por qué a ése. Si el modelo es no lineal, qué efecto marginal se reporta —AME o
