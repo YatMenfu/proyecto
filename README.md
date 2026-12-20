@@ -57,9 +57,6 @@ Se utilizan errores estándar robustos agrupados a nivel de Unidad Primaria de M
 
 Utilizaremos AME en lugar de MEM porque nos permite considerar las características de cada uno de los individuos de la muestra, en lugar de evaluar el efecto sobre un individuo promedio de forma hipotética.
 
-> [La ecuación. Qué estimador y por qué. A qué nivel se agrupan los errores estándar
-> y por qué a ése. Si el modelo es no lineal, qué efecto marginal se reporta —AME o
-> MEM— y por qué.]
 
 ## Estrategia de identificación
 
