@@ -81,7 +81,7 @@ Se realizó un contraste con los resultados publicados por Lara y Li Ng (2026), 
 
 Los autores encuentran que residir en una localidad rural se asocia con una probabilidad de 13.59% puntos porcentuales menor de haber concluido el primer año de educación superior. En nuestra investigación se obtuvo un efecto marginal promedio de −5.15 puntos porcentuales sobre la probabilidad de cursar educación superior, presentando una diferencia de 8.44 puntos porcentuales respecto a la estimación publicada más cercana.
 
-Ambas investigaciones coinciden en el signo negativo de la residencia rural. Las diferencias en magnitud pueden relacionarse con el rango de edad que en el de nosotros es de, las variables de control, la definición de la variable dependiente y el método de cálculo de los efectos marginales.
+Ambas investigaciones coinciden en el signo negativo de la residencia rural. Las diferencias en magnitud pueden relacionarse con el rango de edad que en el de nosotros es de 18 a 24 años y en esta investigación es de 22 a 24 años, las variables de control que por ejemplo en esta investigación toman en cuenta hablantes de una lengua indígena y si el hogar es receptor de remesas, la definición de la variable dependiente y el método de cálculo de los efectos marginales.
 
 De esta manera, los resultados obtenidos son consistentes con la evidencia empírica publicada sobre las desigualdades educativas entre localidades rurales y urbanas en México.
 
