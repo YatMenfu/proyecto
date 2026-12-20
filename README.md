@@ -77,6 +77,14 @@ Se espera encontrar una relación negativa entre vivir en una zona rural y la pr
 
 ## Verificación
 
+Se realizó un contraste con los resultados publicados por Lara y Li Ng (2026), en su investigación *Desigualdades educativas en México: Inequidades y rezago educativo*, en la cual se utiliza un modelo Probit con datos de la ENIGH 2024.
+
+Los autores encuentran que residir en una localidad rural se asocia con una probabilidad de 13.59% puntos porcentuales menor de haber concluido el primer año de educación superior. En nuestra investigación se obtuvo un efecto marginal promedio de −5.15 puntos porcentuales sobre la probabilidad de cursar educación superior, presentando una diferencia de 8.44 puntos porcentuales respecto a la estimación publicada más cercana.
+
+Ambas investigaciones coinciden en el signo negativo de la residencia rural. Las diferencias en magnitud pueden relacionarse con el rango de edad que en el de nosotros es de, las variables de control, la definición de la variable dependiente y el método de cálculo de los efectos marginales.
+
+De esta manera, los resultados obtenidos son consistentes con la evidencia empírica publicada sobre las desigualdades educativas entre localidades rurales y urbanas en México.
+
 > [Cuál de las tres se hizo, y su resultado:
 >  - contraste contra un número publicado: [cuál, qué tan cerca quedó]
 >  - dos implementaciones independientes que coinciden: [cuáles, a qué tolerancia]
