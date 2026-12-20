@@ -114,7 +114,7 @@ Los cuadros y figuras se escriben en `resultados/`.
 
 ## Declaración del uso de inteligencia artificial
 
-Se usó para mejorar la redacción, comprobar que las unidades estaban correctas, en la parte del código se usó para agregar los documentos tipo csv, especificar los errores robustos y se buscó el archivo para verificar 
+Se usó para mejorar la redacción, comprobar que las unidades estaban correctas, con su ayuda se buscó el archivo para verificar y ay elegí cuál era el más cercano a mi proyecto y utilizaba daos parecidos pero contrastantes, en la parte del código se usó para agregar los documentos tipo csv y especificar los errores robustos.
 > [En qué se usó: escribir código, depurar, redactar, buscar referencias, ninguna.
 >
 > Confirmación de que toda referencia bibliográfica fue verificada contra la fuente
