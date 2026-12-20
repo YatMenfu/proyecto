@@ -80,7 +80,7 @@ Se espera encontrar una relación negativa entre vivir en una zona rural y la pr
 Se realizó un contraste con los resultados publicados por Lara y Li Ng (2026), en su investigación *Desigualdades educativas en México: Inequidades y rezago educativo*, en la cual se utiliza un modelo Probit con datos de la ENIGH 2024.
 
 En esta investigación mide haber completado por lo menos el primer año de educación universitaria o profesional entre la población de 
-22 a 24 añosn el caso del primer año de universidad, se concluye que esta población tiene entre 9 y 14 pp menos de probabilidad de concluir al menos el primer año de estudios superiores con respecto a quienes habitan en zonas urbanas. 
+22 a 24 años en el caso del primer año de universidad, se concluye que esta población tiene entre 9 y 14 pp menos de probabilidad de concluir al menos el primer año de estudios superiores con respecto a quienes habitan en zonas urbanas. 
 
 Los autores encuentran que residir en una localidad rural se asocia con una probabilidad de 13.59% puntos porcentuales menor de haber concluido el primer año de educación superior. En nuestra investigación se obtuvo un efecto marginal promedio de −5.15 puntos porcentuales sobre la probabilidad de cursar educación superior, presentando una diferencia de 8.44 puntos porcentuales respecto a la estimación publicada más cercana.
 
