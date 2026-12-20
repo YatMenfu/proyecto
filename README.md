@@ -134,3 +134,5 @@ adjunta**.
 > https://www.inegi.org.mx/programas/enape/2021/#microdatos
 
 > https://www.inegi.org.mx/programas/enigh/nc/2024/#datos_abiertos
+
+> Lara, M., & Li Ng, J. J. (2026). Desigualdades educativas en México: Inequidades y rezago educativo (Documento de Trabajo 26/05). BBVA Research. https://www.bbvaresearch.com/wp-content/uploads/2026/05/2026-05-27-Desigualdades-educativas-en-Mexico.pdf
