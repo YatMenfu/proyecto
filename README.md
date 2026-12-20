@@ -46,7 +46,7 @@ Z_i ={}& \beta_0 + \beta_1 Rural_i + \beta_2 Edad_i \\
 \end{aligned}
 $$
 
-Se utiliza un modelo Probit estimado mediante máxima verosimilitud debido a que la variable dependiente es binaria: toma el valor de uno si el joven cursa estudios de educación superior y cero en caso contrario.
+Se utiliza un modelo Probit debido a que la variable dependiente es binaria y toma el valor de 1 si el joven cursa estudios de educación superior y 0 en caso contrario.
 
 Se selecciona Probit frente al Modelo de Probabilidad Lineal estimado por Mínimos Cuadrados Ordinarios, debido a que permite obtener probabilidades dentro del intervalo de cero a uno y efectos marginales que varían según las características de cada individuo.La interpretación causal del resultado requiere que, una vez consideradas la edad, el sexo, la escolaridad de ambos padres y las características socioeconómicas y geográficas previas, no existan factores no observados que influyan simultáneamente en la residencia rural y en la probabilidad de cursar educación superior.
 
