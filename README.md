@@ -42,7 +42,7 @@ $$
 Z_i ={}& \beta_0 + \beta_1 Rural_i + \beta_2 Edad_i \\
 &+ \beta_3 Mujer_i + \boldsymbol{\beta}_4' EscMadre_i \\
 &+ \boldsymbol{\beta}_5' EscPadre_i + \boldsymbol{\beta}_6' Estrato_i \\
-&+ \beta_7 Ingreso_i + \delta_{e(i)}
+&+ \beta_7 Ingreso_i + \beta_8 Entidad_i + \delta_{e(i)}
 \end{aligned}
 $$
 
