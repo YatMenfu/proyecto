@@ -88,7 +88,7 @@ Por tanto, los resultados obtenidos son consistentes con la evidencia empírica 
 ## Cómo reproducir
 
 ```bash
-git clone [url]
+git clone [https://github.com/YatMenfu/proyecto]
 cd [carpeta]
 pip install -r requirements.txt
 ```
