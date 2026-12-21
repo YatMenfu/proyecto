@@ -95,8 +95,8 @@ pip install -r requirements.txt
 
 Después, ejecutar en este orden:
 
-1. `codigo/[cuaderno_1].ipynb` — [qué hace, qué produce]
-2. `codigo/[cuaderno_2].ipynb` — [qué hace, qué produce]
+1. `codigo/Base_de_datos.ipynb` — Creamos nuestra base de datos uniendo dos encuentas
+2. `codigo/Estimación.ipynb` — Limpiamos nuestros datos, estimamos nuestro modelo y sacamos sus efectos marginales
 
 Los cuadros y figuras se escriben en `resultados/`.
 
