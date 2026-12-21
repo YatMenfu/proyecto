@@ -89,7 +89,8 @@ Por tanto, los resultados obtenidos son consistentes con la evidencia empírica 
 
 ```bash
 git clone [https://github.com/YatMenfu/proyecto]
-cd [carpeta]
+cd [git clone [https://github.com/YatMenfu/proyecto]
+cd [proyecto-prueba]
 pip install -r requirements.txt
 ```
 
