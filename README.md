@@ -104,7 +104,7 @@ Los cuadros y figuras se escriben en `resultados/`.
 
 ## Declaración del uso de inteligencia artificial
 
-Se usó para mejorar la redacción, comprobar que las unidades estaban correctas, con su ayuda se buscó el archivo para verificar y elegí cuál era el más cercano a mi proyecto y utilizaba daos parecidos pero contrastantes, creación de la referencia en formato APA, en la parte del código se usó para agregar los documentos tipo CSV y especificar los errores robustos.
+Se usó para mejorar la redacción, comprobar que las unidades estaban correctas, con su ayuda se buscó el archivo para verificar y elegí cuál era el más cercano a mi proyecto y utilizaba datos parecidos, creación de la referencia en formato APA, en la parte del código se usó para agregar los documentos tipo CSV y especificar los errores robustos.
 
 Toda referencia bibliográfica fue verificada contra la fuente real y todo dato númerico proviene de los datos iniciales de las encuestas, el código o de la investigación de verificación.
 > [En qué se usó: escribir código, depurar, redactar, buscar referencias, ninguna.
